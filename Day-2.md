@@ -11,7 +11,7 @@
 - add beat grid to repo
 
 ## What we achieved
-
+- to be completed Wed 12th Jun(am)
 
 
 ![](https://github.com/shektor/rhythm-is-a-maker/blob/master/images/day_2.jpg)
