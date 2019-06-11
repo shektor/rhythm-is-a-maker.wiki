@@ -15,4 +15,4 @@
 - set up repo
 - created a button pn tone.js which creates a noise
 
-![](https://github.com/shektor/rhythm-is-a-maker/blob/master/images/day_1.png)
+![](https://github.com/shektor/rhythm-is-a-maker/blob/master/images/day_1.jpg)
