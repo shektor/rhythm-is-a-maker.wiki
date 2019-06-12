@@ -10,7 +10,8 @@
 ## What we achieved
 
 - mp3 sounds added
-- tests working
+- Cypress test framework added and working
+- optimised app structure
 - readme updated
 - more to possibly be added Thurs 13th Jun (am)
 
