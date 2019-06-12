@@ -20,4 +20,4 @@
 - set up daily retro wiki
 
 
-![](https://github.com/shektor/rhythm-is-a-maker/blob/master/images/day_2.jpg)
+![day_2](https://user-images.githubusercontent.com/44870179/59339570-50fe4880-8cfc-11e9-8775-c2aa07a9c8b6.jpg)
