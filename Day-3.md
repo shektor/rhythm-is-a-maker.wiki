@@ -9,3 +9,6 @@
 
 ## What we achieved
 - to be added Thurs 13th Jun (am)
+
+
+![](https://github.com/shektor/rhythm-is-a-maker/blob/master/images/day_3.jpg)
