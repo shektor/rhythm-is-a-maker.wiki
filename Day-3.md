@@ -8,7 +8,11 @@
 - update readme
 
 ## What we achieved
-- to be added Thurs 13th Jun (am)
+
+- mp3 sounds added
+- tests working
+- readme updated
+- more to possibly be added Thurs 13th Jun (am)
 
 
 ![day_3](https://user-images.githubusercontent.com/44870179/59339397-054b9f00-8cfc-11e9-8399-fe93b8629ec8.jpg)
