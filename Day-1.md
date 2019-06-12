@@ -4,7 +4,6 @@
 - tone.js alternative - research using MP3/WAV within code
 - drawing the homepage - framework
 - research connecting 2 computer to see how it works
-
 - briefly discussed Travis, Heroku alternative(JS) and Jasmine
 
 ## What we achieved
