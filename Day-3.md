@@ -11,4 +11,4 @@
 - to be added Thurs 13th Jun (am)
 
 
-![](https://github.com/shektor/rhythm-is-a-maker/blob/master/images/day_3.jpg)
+![day_3](https://user-images.githubusercontent.com/44870179/59339397-054b9f00-8cfc-11e9-8399-fe93b8629ec8.jpg)
