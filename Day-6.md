@@ -17,6 +17,6 @@
 
 ![image](https://user-images.githubusercontent.com/44870179/59617055-856b6d80-911d-11e9-908a-55c9e8d11e2f.png)
 
-The blow image says day 1 but is actually from this same day, day 6 in the afternoon.
+The below image says day 1 but is actually from this same day, day 6 in the afternoon.
 
 ![image](https://user-images.githubusercontent.com/44870179/59635244-a301fc80-9148-11e9-8704-e0f2c2e750d7.png)
