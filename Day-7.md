@@ -20,4 +20,9 @@
 
 ## What we achieved
 
-- to be completed...
+- usernames and connected count
+- new design layout
+- be able to play chords on keyboard
+- keyboard keys to light up when pressed
+
+![image](https://user-images.githubusercontent.com/44870179/59714030-9218c000-9208-11e9-9ec2-345fbf41827f.png)
