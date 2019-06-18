@@ -1,5 +1,7 @@
 ## Plan
 
+![Day_5](https://user-images.githubusercontent.com/44870179/59519453-c6fedd00-8ebf-11e9-9e06-1e663825e014.jpg)
+
 - Add wavs
 - give each sound it's own colour
 - highlight every 1st beat
@@ -21,4 +23,3 @@
 - BPM
 - numerical counter visual
 
-![Day_5](https://user-images.githubusercontent.com/44870179/59519453-c6fedd00-8ebf-11e9-9e06-1e663825e014.jpg)
