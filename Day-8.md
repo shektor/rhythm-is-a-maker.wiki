@@ -9,4 +9,6 @@
 
 ## What we achieved
 
-- to be completed...
+- volume and sound effects for keyboard
+- style the chat and instructions
+- disco mode - lights/title to flash with buttons
