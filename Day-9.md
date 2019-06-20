@@ -12,4 +12,4 @@
 
 ## What we achieved
 
-- all of the above plus a screen recording of the app in use for the demo!
+- all of the above!
