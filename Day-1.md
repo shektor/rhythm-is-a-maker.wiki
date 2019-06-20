@@ -14,4 +14,4 @@
 - beat grid layout
 - confirmed us of tone.js
 - set up repo
-- created a button pn tone.js which creates a noise
+- created a button on tone.js which creates a noise
