@@ -12,3 +12,5 @@
 - volume and sound effects for keyboard
 - style the chat and instructions
 - disco mode - lights/title to flash with buttons
+
+![image](https://user-images.githubusercontent.com/44870179/59857252-77615b00-9370-11e9-953e-7924d190d25d.png)
